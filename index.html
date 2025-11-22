@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="calculator" aria-label="Calculator">
+    <div class="top">
+      <div class="brand" aria-hidden="true">
+        <div>
+          <h1>Calculator</h1>
+          <p>Minimal • Responsive • Keyboard friendly</p>
+        </div>
+      </div>
+      <div class="mode">
+        <div id="kbd-hint">⌨️</div>
+      </div>
+    </div>
+
+    <section class="display" role="status" aria-live="polite">
+      <div class="history" id="history"></div>
+      <div class="output" id="display">0</div>
+    </section>
+
+    <div class="helpers">
+      <button class="small-btn" id="ac">AC</button>
+      <button class="small-btn" id="c">C</button>
+      <button class="small-btn" id="back">⌫</button>
+      <button class="small-btn" id="plusminus">±</button>
+    </div>
+
+    <div class="pad" role="group" aria-label="Calculator keypad">
+      <button class="key op" data-key="(">(</button>
+      <button class="key op" data-key=")">)</button>
+      <button class="key op" data-key="%">%</button>
+      <button class="key op" data-key="/">÷</button>
+
+      <button class="key" data-key="7">7</button>
+      <button class="key" data-key="8">8</button>
+      <button class="key" data-key="9">9</button>
+      <button class="key op" data-key="*">×</button>
+
+      <button class="key" data-key="4">4</button>
+      <button class="key" data-key="5">5</button>
+      <button class="key" data-key="6">6</button>
+      <button class="key op" data-key="-">−</button>
+
+      <button class="key" data-key="1">1</button>
+      <button class="key" data-key="2">2</button>
+      <button class="key" data-key="3">3</button>
+      <button class="key op" data-key="+">+</button>
+
+      <button class="key wide" data-key="0">0</button>
+      <button class="key" data-key=".">.</button>
+      <button class="key equal" id="equals" data-key="=">=</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
